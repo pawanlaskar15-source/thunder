@@ -1,0 +1,8 @@
+# Bot Configuration
+BOT_TOKEN=8348546910:AAGtIOC_D8UhVG1g3kIn0-G4OcZQLmO12B0
+MONGO_URL=mongodb+srv://ghostxowner_db_user:LduugkRNq7aYesMG@cluster0.vygk176.mongodb.net/?appName=Cluster0
+BOT_OWNER=7944283616
+Optional: RetroStress API (if needed)
+API_BASE_URL=http://54.163.45.50:4545/attack
+API_KEY=
+ATTACK_METHOD=UDP-BIG

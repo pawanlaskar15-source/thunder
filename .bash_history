@@ -388,3 +388,78 @@ python3 tran.py
 nano tran.py
 python3 tran.py
 sudo su
+suso su
+cd /home/ubuntu
+git init
+git add .
+git commit -m "First commit"
+git branch -M main
+git remote add origin https://github.com/pawanlaskar15-source/ANTIBANxDDOS.git
+git push -u origin main
+git remote remove origin
+git remote add origin https://github.com/pawanlaskar15-source/ANTIBANxDDOS.git
+git push -u origin main
+nano anti.py
+git commit -m "Add anti.py"
+git add anti.py
+git status
+git commit -m "Add anti.py"
+git push origin main
+git remote remove origin
+git remote add origin https://github.com/pawanlaskar15-source/BGMI_ATTACK.git
+git remote -v
+git push -u origin main
+nano attack.py
+rm attack.py
+nano attack.py
+git add attack.py
+git commit -m "Add attack.py"
+git push origin main
+sudo su
+sudo su
+sudo su
+sudo su
+nano ban.py
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo au
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+python3 tran.py
+sudo su
+sudo su
+sudo su
+sudo su
+pkill -9 -f "python3.*thor.py"
+sudo su 
+sudo su
+sudo au
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo su
+sudo au
+sudo su

@@ -20,7 +20,7 @@ import random
 import logging
 
 # ================= CONFIG =================
-BOT_TOKEN = "8745935022:AAF5on0ipVtZHF2LxuZgE11drWYDig5KO8I"
+BOT_TOKEN = "8745935022:AAFwutnVEYkiE3Iobdmd6kgPBrgLMs_PIqE"
 OWNER_IDS = [7944283616]
 DISPLAY_OWNER_ID = 1
 
@@ -40,65 +40,20 @@ DEFAULT_TARGET_MULTIPLIER = 1
 CREDITS_PER_HOUR = 10
 CREDITS_PER_DAY = 240
 
-# Video URLs
-VIDEO_URLS = [
-    "https://t.me/reelssgrp/311", "https://t.me/reelssgrp/310", "https://t.me/reelssgrp/309",
-    "https://t.me/reelssgrp/308", "https://t.me/reelssgrp/307", "https://t.me/reelssgrp/306",
-    "https://t.me/reelssgrp/304", "https://t.me/reelssgrp/305", "https://t.me/reelssgrp/303",
-    "https://t.me/reelssgrp/302", "https://t.me/reelssgrp/301", "https://t.me/reelssgrp/300",
-    "https://t.me/reelssgrp/91", "https://t.me/reelssgrp/90", "https://t.me/reelssgrp/89",
-    "https://t.me/reelssgrp/88", "https://t.me/reelssgrp/87", "https://t.me/reelssgrp/86",
-    "https://t.me/reelssgrp/85", "https://t.me/reelssgrp/84", "https://t.me/reelssgrp/83",
-    "https://t.me/reelssgrp/82", "https://t.me/reelssgrp/81", "https://t.me/reelssgrp/80",
-    "https://t.me/reelssgrp/79", "https://t.me/reelssgrp/78", "https://t.me/reelssgrp/77",
-    "https://t.me/reelssgrp/62", "https://t.me/reelssgrp/61", "https://t.me/reelssgrp/60",
-    "https://t.me/reelssgrp/59", "https://t.me/reelssgrp/58", "https://t.me/reelssgrp/57",
-    "https://t.me/reelssgrp/56", "https://t.me/reelssgrp/54", "https://t.me/reelssgrp/50",
-    "https://t.me/reelssgrp/49", "https://t.me/reelssgrp/48", "https://t.me/reelssgrp/47",
-    "https://t.me/reelssgrp/45", "https://t.me/reelssgrp/43", "https://t.me/reelssgrp/41",
-    "https://t.me/reelssgrp/40", "https://t.me/reelssgrp/39", "https://t.me/reelssgrp/38",
-    "https://t.me/reelssgrp/36", "https://t.me/reelssgrp/35", "https://t.me/reelssgrp/2",
-    "https://t.me/reelssgrp/3", "https://t.me/reelssgrp/4", "https://t.me/reelssgrp/5",
-    "https://t.me/reelssgrp/6", "https://t.me/reelssgrp/7", "https://t.me/reelssgrp/8",
-    "https://t.me/reelssgrp/9", "https://t.me/reelssgrp/10", "https://t.me/reelssgrp/11",
-    "https://t.me/reelssgrp/12", "https://t.me/reelssgrp/13", "https://t.me/reelssgrp/14",
-    "https://t.me/reelssgrp/15", "https://t.me/reelssgrp/16", "https://t.me/reelssgrp/17",
-    "https://t.me/reelssgrp/18", "https://t.me/reelssgrp/19", "https://t.me/reelssgrp/20",
-    "https://t.me/reelssgrp/21", "https://t.me/reelssgrp/22", "https://t.me/reelssgrp/23",
-    "https://t.me/reelssgrp/24", "https://t.me/reelssgrp/25", "https://t.me/reelssgrp/26",
-    "https://t.me/reelssgrp/27", "https://t.me/reelssgrp/28", "https://t.me/reelssgrp/29",
-    "https://t.me/reelssgrp/30", "https://t.me/reelssgrp/106", "https://t.me/reelssgrp/107",
-    "https://t.me/reelssgrp/108", "https://t.me/reelssgrp/109", "https://t.me/reelssgrp/110",
-    "https://t.me/reelssgrp/111", "https://t.me/reelssgrp/112", "https://t.me/reelssgrp/113",
-    "https://t.me/reelssgrp/114", "https://t.me/reelssgrp/115", "https://t.me/reelssgrp/116",
-    "https://t.me/reelssgrp/117", "https://t.me/reelssgrp/118", "https://t.me/reelssgrp/119",
-    "https://t.me/reelssgrp/120", "https://t.me/reelssgrp/121", "https://t.me/reelssgrp/122",
-    "https://t.me/reelssgrp/123", "https://t.me/reelssgrp/124", "https://t.me/reelssgrp/125",
-    "https://t.me/reelssgrp/126", "https://t.me/reelssgrp/127", "https://t.me/reelssgrp/128",
-    "https://t.me/reelssgrp/129", "https://t.me/reelssgrp/130", "https://t.me/reelssgrp/131",
-    "https://t.me/reelssgrp/132", "https://t.me/reelssgrp/133", "https://t.me/reelssgrp/134",
-    "https://t.me/reelssgrp/135", "https://t.me/reelssgrp/136", "https://t.me/reelssgrp/137",
-    "https://t.me/reelssgrp/138", "https://t.me/reelssgrp/139", "https://t.me/reelssgrp/140",
-    "https://t.me/reelssgrp/141", "https://t.me/reelssgrp/146", "https://t.me/reelssgrp/149",
-    "https://t.me/reelssgrp/150", "https://t.me/reelssgrp/151", "https://t.me/reelssgrp/152",
-    "https://t.me/reelssgrp/153", "https://t.me/reelssgrp/154", "https://t.me/reelssgrp/155",
-    "https://t.me/reelssgrp/156", "https://t.me/reelssgrp/157", "https://t.me/reelssgrp/158",
-    "https://t.me/reelssgrp/161", "https://t.me/reelssgrp/162", "https://t.me/reelssgrp/231",
-    "https://t.me/reelssgrp/237", "https://t.me/reelssgrp/238", "https://t.me/reelssgrp/239",
-    "https://t.me/reelssgrp/242", "https://t.me/reelssgrp/248", "https://t.me/reelssgrp/249",
-    "https://t.me/reelssgrp/250", "https://t.me/reelssgrp/251", "https://t.me/reelssgrp/253",
-    "https://t.me/reelssgrp/254", "https://t.me/reelssgrp/256", "https://t.me/reelssgrp/257",
-    "https://t.me/reelssgrp/258", "https://t.me/reelssgrp/259", "https://t.me/reelssgrp/260",
-    "https://t.me/reelssgrp/261", "https://t.me/reelssgrp/262", "https://t.me/reelssgrp/263",
-    "https://t.me/reelssgrp/264", "https://t.me/reelssgrp/265", "https://t.me/reelssgrp/266",
-    "https://t.me/reelssgrp/267", "https://t.me/reelssgrp/268", "https://t.me/reelssgrp/269",
-    "https://t.me/reelssgrp/270", "https://t.me/reelssgrp/271", "https://t.me/reelssgrp/272",
-    "https://t.me/reelssgrp/273", "https://t.me/reelssgrp/274", "https://t.me/reelssgrp/275",
-    "https://t.me/reelssgrp/276", "https://t.me/reelssgrp/278", "https://t.me/reelssgrp/279",
-    "https://t.me/reelssgrp/280", "https://t.me/reelssgrp/281", "https://t.me/reelssgrp/283",
-    "https://t.me/reelssgrp/284", "https://t.me/reelssgrp/285", "https://t.me/reelssgrp/286",
-    "https://t.me/reelssgrp/287", "https://t.me/reelssgrp/288", "https://t.me/reelssgrp/289"
+# Required Channels
+REQUIRED_CHANNELS = [
+    "https://t.me/thunderdimdosofficial",
+    "https://t.me/godxddos",
+    "https://t.me/ddosserverx"
 ]
+
+# Extract channel usernames/IDs from URLs
+CHANNEL_USERNAMES = []
+for channel in REQUIRED_CHANNELS:
+    if "+" in channel:
+        CHANNEL_USERNAMES.append(channel.split("/")[-1])
+    else:
+        CHANNEL_USERNAMES.append(channel.split("/")[-1])
 
 # Disable logging
 logging.basicConfig(level=logging.CRITICAL)
@@ -130,6 +85,7 @@ user_attack_history_col = db["user_attack_history"]
 all_groups_col = db["all_groups"]
 admins_col = db["admins"]
 admin_logs_col = db["admin_logs"]
+feedback_pending_col = db["feedback_pending"]
 
 # Initialize settings if not present
 if settings_col.count_documents({}) == 0:
@@ -143,7 +99,8 @@ if settings_col.count_documents({}) == 0:
         "maintenance_start_time": None,
         "api_url": DEFAULT_API_URL,
         "api_key": DEFAULT_API_KEY,
-        "target_multiplier": DEFAULT_TARGET_MULTIPLIER
+        "target_multiplier": DEFAULT_TARGET_MULTIPLIER,
+        "channel_required": False
     })
 
 def get_setting(key, default=None):
@@ -164,6 +121,64 @@ def set_global_target_multiplier(multiplier):
         multiplier = 10
     update_setting("target_multiplier", multiplier)
     return multiplier
+
+# ------------------ Channel Join Check Functions ------------------
+def is_channel_required():
+    return get_setting("channel_required", False)
+
+def check_user_channels(user_id):
+    if not is_channel_required():
+        return True, []
+    
+    not_joined = []
+    for channel in CHANNEL_USERNAMES:
+        try:
+            chat_member = bot.get_chat_member(f"@{channel}", user_id)
+            if chat_member.status in ['left', 'kicked']:
+                not_joined.append(channel)
+        except Exception as e:
+            not_joined.append(channel)
+    
+    return len(not_joined) == 0, not_joined
+
+def get_channels_markup():
+    markup = InlineKeyboardMarkup(row_width=1)
+    for channel in CHANNEL_USERNAMES:
+        btn = InlineKeyboardButton(
+            f"📢 Join {channel}", 
+            url=f"https://t.me/{channel}"
+        )
+        markup.add(btn)
+    
+    check_btn = InlineKeyboardButton("✅ I have joined all channels", callback_data="check_channels")
+    markup.add(check_btn)
+    return markup
+
+@bot.callback_query_handler(func=lambda call: call.data == "check_channels")
+def check_channels_callback(call):
+    user_id = call.from_user.id
+    joined, not_joined = check_user_channels(user_id)
+    
+    if joined:
+        bot.answer_callback_query(call.id, "✅ All channels joined! You can now use /attack.", show_alert=True)
+        bot.edit_message_text(
+            "✅ <b>All channels joined!</b>\n\nYou can now use /attack.",
+            chat_id=call.message.chat.id,
+            message_id=call.message.message_id,
+            parse_mode="HTML"
+        )
+    else:
+        not_joined_list = "\n".join([f"• @{ch}" for ch in not_joined])
+        bot.answer_callback_query(call.id, "❌ Please join all channels first!", show_alert=True)
+        bot.edit_message_text(
+            f"❌ <b>You haven't joined all required channels!</b>\n\n"
+            f"Please join these channels:\n{not_joined_list}\n\n"
+            f"Then click the button below.",
+            chat_id=call.message.chat.id,
+            message_id=call.message.message_id,
+            parse_mode="HTML",
+            reply_markup=get_channels_markup()
+        )
 
 # ------------------ Helper Functions ------------------
 def is_owner(user_id):
@@ -258,6 +273,19 @@ def check_access(message):
 
     if is_owner(user_id):
         return True
+
+    if is_channel_required() and not is_group(message):
+        joined, not_joined = check_user_channels(user_id)
+        if not joined:
+            not_joined_list = "\n".join([f"• @{ch}" for ch in not_joined])
+            bot.reply_to(message,
+                f"🔒 <b>Channel Join Required!</b>\n\n"
+                f"Please join these channels to use the bot:\n{not_joined_list}\n\n"
+                f"After joining, click the button below to verify.",
+                parse_mode="HTML",
+                reply_markup=get_channels_markup()
+            )
+            return False
 
     if is_group(message):
         record_all_group(message.chat.id, message.chat.title or "")
@@ -377,9 +405,6 @@ def check_port_protection(user_id, target, port):
             return True, int(remaining)
     return False
 
-def get_random_video():
-    return random.choice(VIDEO_URLS)
-
 # ================= API CALL =================
 def execute_attack(target, port, duration):
     api_key = get_setting("api_key", DEFAULT_API_KEY)
@@ -395,18 +420,6 @@ def execute_attack(target, port, duration):
             return {"success": False, "status_code": response.status_code}
     except Exception as e:
         return {"success": False, "status_code": 500}
-
-def send_attack_video(chat_id, video_url, caption):
-    try:
-        if video_url:
-            bot.send_video(chat_id, video_url, caption=caption, parse_mode="HTML", supports_streaming=True)
-            return True
-        else:
-            bot.send_message(chat_id, caption, parse_mode="HTML")
-            return False
-    except Exception as e:
-        bot.send_message(chat_id, caption, parse_mode="HTML")
-        return False
 
 def start_attack_single(target, port, duration, user_id, chat_id, attack_index, total_attacks, cooldown_seconds, attack_id):
     try:
@@ -465,8 +478,21 @@ def start_attack(target, port, duration, message, attack_id, cooldown_seconds, m
         user_id = message.from_user.id
         chat_id = message.chat.id
         
-        initial_msg = f"⚡ Attack Launched!\n\n🎯 Target: {target}:{port}\n⏱️ Time: {duration}s\n📊 Multiplier: {multiplier}x\n⏳ Please wait..."
-        sent_msg = bot.reply_to(message, initial_msg, parse_mode="HTML")
+        # Send attack launched message
+        chat_type = "Group" if is_group(message) else "Private"
+        method = "game"
+        cooldown = get_user_cooldown(user_id)
+        
+        caption = f"🌐⚡ <b>ATTACK LAUNCHED</b> ⚡🌐\n\n"
+        caption += f"🖥️ <b>Target:</b> {target}:{port}\n"
+        caption += f"⌛ <b>Duration:</b> {duration} seconds\n"
+        caption += f"🔄 <b>Power:</b> {multiplier}x concurrent\n"
+        caption += f"🔧 <b>Method:</b> {method}\n"
+        caption += f"🌍 <b>Location:</b> {chat_type}\n"
+        caption += f"🕐 <b>Cooldown:</b> {cooldown}s\n\n"
+        caption += f"🟢 <b>Attack is now running</b>"
+        
+        sent_msg = bot.reply_to(message, caption, parse_mode="HTML")
 
         threads = []
         for i in range(multiplier):
@@ -494,29 +520,29 @@ def start_attack(target, port, duration, message, attack_id, cooldown_seconds, m
             threads.append(thread)
             time.sleep(0.3)
 
-        video_url = get_random_video()
-        
-        caption = f"⚡ <b>Attack Launched!</b>\n\n"
-        caption += f"🎯 <b>Target:</b> {target}:{port}\n"
-        caption += f"⏱️ <b>Duration:</b> {duration}s\n"
-        caption += f"📊 <b>Multiplier:</b> {multiplier}x (Total: {multiplier} concurrent attacks)\n"
-        caption += f"👤 <b>User:</b> {user_id}\n"
-        caption += f"📅 <b>Time:</b> {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
-        caption += f"\n📹 <b>Attack Video:</b>"
-
-        try:
-            bot.delete_message(chat_id, sent_msg.message_id)
-        except:
-            pass
-        
-        send_attack_video(chat_id, video_url, caption)
-
         with _attack_lock:
             if not is_owner(user_id):
                 user_cooldowns[str(user_id)] = datetime.now() + timedelta(seconds=duration + cooldown_seconds)
 
         for thread in threads:
             thread.join()
+
+        # Send notification to owner
+        owner_msg = f"⚡ <b>Attack Completed</b>\n\n"
+        owner_msg += f"👤 <b>User:</b> {user_id}\n"
+        owner_msg += f"🖥️ <b>Target:</b> {target}:{port}\n"
+        owner_msg += f"⌛ <b>Duration:</b> {duration}s\n"
+        owner_msg += f"🔄 <b>Power:</b> {multiplier}x\n"
+        owner_msg += f"🌍 <b>Location:</b> {chat_type}\n"
+        owner_msg += f"📅 <b>Time:</b> {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
+        
+        for owner_id in OWNER_IDS:
+            try:
+                bot.send_message(owner_id, owner_msg, parse_mode="HTML")
+            except:
+                pass
+
+        # DO NOT DELETE THE MESSAGE - Keep it visible
 
     except Exception as e:
         with _attack_lock:
@@ -544,6 +570,22 @@ def generate_code(prefix="", length=8):
     if prefix:
         return f"{prefix.upper()}-{random_part}"
     return random_part
+
+# ================= COPY BUTTON FUNCTION =================
+def copy_button(code):
+    markup = InlineKeyboardMarkup()
+    copy_btn = InlineKeyboardButton("📋 Click to Copy", callback_data=f"copy_{code}")
+    markup.add(copy_btn)
+    return markup
+
+@bot.callback_query_handler(func=lambda call: call.data.startswith('copy_'))
+def copy_callback(call):
+    code = call.data.replace('copy_', '')
+    try:
+        bot.answer_callback_query(call.id, f"✅ Copied: {code}", show_alert=False)
+        bot.send_message(call.message.chat.id, f"📋 <b>Code Copied:</b> <code>{code}</code>", parse_mode="HTML")
+    except Exception as e:
+        bot.answer_callback_query(call.id, "❌ Failed to copy", show_alert=True)
 
 # ================= TARGET COMMAND =================
 @bot.message_handler(commands=['target'])
@@ -589,12 +631,42 @@ def target_command(message):
     except ValueError:
         bot.reply_to(message, "❌ Invalid number! Use: /target 1-10", parse_mode="HTML")
 
+# ================= CHANNEL REQUIRED COMMAND =================
+@bot.message_handler(commands=['required'])
+def required_command(message):
+    if not is_owner(message.from_user.id):
+        bot.reply_to(message, "❌ Only owner can use this command!", parse_mode="HTML")
+        return
+    
+    parts = message.text.split()
+    if len(parts) != 2 or parts[1].lower() not in ['on', 'off']:
+        bot.reply_to(message, 
+            "⚠️ Usage: /required on/off\n\n"
+            "When ON, users must join all required channels before using the bot.\n\n"
+            "📢 Required Channels:\n" + 
+            "\n".join([f"• @{ch}" for ch in CHANNEL_USERNAMES]),
+            parse_mode="HTML")
+        return
+    
+    state = parts[1].lower() == 'on'
+    update_setting("channel_required", state)
+    
+    status = "ON 🔒" if state else "OFF ✅"
+    bot.reply_to(message, 
+        f"📢 <b>Channel Required System: {status}</b>\n\n"
+        f"Users {'must' if state else 'do not need to'} join channels before using the bot.\n\n"
+        f"📢 Required Channels:\n" + 
+        "\n".join([f"• @{ch}" for ch in CHANNEL_USERNAMES]),
+        parse_mode="HTML")
+
 # ================= ALL BOT COMMANDS =================
 
 @bot.message_handler(commands=['start'])
 def start_command(message):
     user_id = message.from_user.id
     multiplier = get_global_target_multiplier()
+    channel_req = is_channel_required()
+    feedback_enabled = get_setting("feedback_system", False)
     
     if get_setting("maintenance_mode", False) and not is_owner(user_id):
         bot.reply_to(message, "🛠️ Bot is under maintenance. Please try again later.")
@@ -606,10 +678,25 @@ def start_command(message):
     if is_group(message):
         record_all_group(message.chat.id, message.chat.title or "")
 
+    if channel_req and not is_group(message) and not is_owner(user_id):
+        joined, not_joined = check_user_channels(user_id)
+        if not joined:
+            not_joined_list = "\n".join([f"• @{ch}" for ch in not_joined])
+            bot.reply_to(message,
+                f"🔒 <b>Channel Join Required!</b>\n\n"
+                f"Please join these channels to use the bot:\n{not_joined_list}\n\n"
+                f"After joining, click the button below to verify.",
+                parse_mode="HTML",
+                reply_markup=get_channels_markup()
+            )
+            return
+
     if is_owner(user_id) and not is_group(message):
         bot.reply_to(message,
             f"👑 <b>Welcome Owner!</b>\n\n"
-            f"📊 Current Multiplier: {multiplier}x\n\n"
+            f"📊 Current Multiplier: {multiplier}x\n"
+            f"🔒 Channel Required: {'ON' if channel_req else 'OFF'}\n"
+            f"📸 Feedback System: {'ON' if feedback_enabled else 'OFF'}\n\n"
             "🔹 /owner – View Owner Panel\n"
             "🔹 /state – View detailed statistics\n\n"
             "✨ <b>User Commands:</b>\n"
@@ -626,7 +713,9 @@ def start_command(message):
     if is_reseller(user_id) and not is_group(message):
         bot.reply_to(message,
             f"💼 <b>Welcome Reseller!</b>\n\n"
-            f"📊 Current Multiplier: {multiplier}x\n\n"
+            f"📊 Current Multiplier: {multiplier}x\n"
+            f"🔒 Channel Required: {'ON' if channel_req else 'OFF'}\n"
+            f"📸 Feedback System: {'ON' if feedback_enabled else 'OFF'}\n\n"
             "🔹 /reseller_panel – View Reseller Panel\n\n"
             "✨ <b>User Commands:</b>\n"
             "🎯 /attack &lt;ip&gt; &lt;port&gt; &lt;time&gt; – Start attack\n"
@@ -674,6 +763,8 @@ def help_command(message):
     if not check_access(message):
         return
     multiplier = get_global_target_multiplier()
+    channel_req = is_channel_required()
+    feedback_enabled = get_setting("feedback_system", False)
     text = f"""❓ <b>Help Menu</b>
 
 🎯 /attack &lt;ip&gt; &lt;port&gt; &lt;time&gt; – Start attack
@@ -686,7 +777,9 @@ def help_command(message):
 📢 /report &lt;message&gt; – Send feedback to owner
 ❓ /help – This menu
 
-📊 <b>Current Global Multiplier:</b> {multiplier}x"""
+📊 <b>Current Global Multiplier:</b> {multiplier}x
+🔒 <b>Channel Required:</b> {'ON' if channel_req else 'OFF'}
+📸 <b>Feedback System:</b> {'ON' if feedback_enabled else 'OFF'}"""
     if is_group(message):
         text += "\n\n⚠️ Some commands like /redeem and /check_my_access work only in private chat."
     bot.reply_to(message, text, parse_mode="HTML")
@@ -782,10 +875,24 @@ def check_my_access(message):
     text += f"📅 Expiry date: {expires.strftime('%Y-%m-%d %H:%M:%S')}"
     bot.reply_to(message, text, parse_mode="HTML")
 
+# ================= REPORT/FEEDBACK COMMAND =================
 @bot.message_handler(commands=['report'])
 def report_command(message):
     if not check_access(message):
         return
+    
+    feedback_enabled = get_setting("feedback_system", False)
+    
+    if feedback_enabled:
+        if not is_group(message):
+            bot.reply_to(message, 
+                "📸 <b>Feedback System is ON</b>\n\n"
+                "To send feedback, please send a <b>photo</b> with your feedback.\n"
+                "After sending the photo, you can use /attack again.\n\n"
+                "⚠️ You must send a photo to provide feedback.",
+                parse_mode="HTML")
+        return
+    
     parts = message.text.split(maxsplit=1)
     if len(parts) < 2:
         bot.reply_to(message, "⚠️ Usage: /report &lt;your message&gt;\nExample: /report Bot is slow", parse_mode="HTML")
@@ -807,6 +914,46 @@ def report_command(message):
         bot.reply_to(message, "✅ Your report has been sent to the owners. Thank you!")
     except Exception as e:
         bot.reply_to(message, "❌ Failed to send report. Please try again later.")
+
+# ================= FEEDBACK PHOTO HANDLER =================
+@bot.message_handler(content_types=['photo'])
+def handle_feedback_photo(message):
+    if not check_access(message):
+        return
+    
+    user_id = message.from_user.id
+    feedback_enabled = get_setting("feedback_system", False)
+    
+    if not feedback_enabled:
+        return
+    
+    if is_group(message):
+        return
+    
+    pending = feedback_pending_col.find_one({"_id": str(user_id)})
+    if pending:
+        try:
+            user = message.from_user
+            user_info = f"User: {user.id}"
+            if user.username:
+                user_info += f" (@{html.escape(user.username)})"
+            elif user.first_name:
+                user_info += f" ({html.escape(user.first_name)})"
+            
+            caption = f"📸 <b>Feedback Photo</b>\n\n{user_info}\n\n📅 Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
+            
+            for owner_id in OWNER_IDS:
+                try:
+                    bot.send_photo(owner_id, message.photo[-1].file_id, caption=caption, parse_mode="HTML")
+                except:
+                    pass
+            
+            feedback_pending_col.delete_one({"_id": str(user_id)})
+            bot.reply_to(message, "✅ Feedback photo sent to owner! You can now use /attack again.")
+        except Exception as e:
+            bot.reply_to(message, f"❌ Failed to send feedback: {str(e)[:100]}")
+    else:
+        bot.reply_to(message, "📸 Photo received! Use /attack to start attack or /report to send feedback.")
 
 # ================= RESELLER COMMANDS =================
 @bot.message_handler(commands=['reseller_panel'])
@@ -876,7 +1023,6 @@ def gen_reseller(message):
         bot.reply_to(message, "❌ Time and count must be numbers.")
         return
 
-    # Support both singular and plural
     if unit in ['hour', 'hours', 'h']:
         unit = 'hours'
     elif unit in ['day', 'days', 'd']:
@@ -888,13 +1034,12 @@ def gen_reseller(message):
     total_cost = 0
     
     if not is_owner(user_id):
-        # Calculate credit cost
         if unit == 'hours':
             total_cost = time_value * CREDITS_PER_HOUR * count
-            if time_value > 360:  # Max 360 hours (15 days)
+            if time_value > 360:
                 bot.reply_to(message, f"❌ Resellers can generate keys for a maximum of 360 hours (15 days).")
                 return
-        else:  # days
+        else:
             total_cost = time_value * CREDITS_PER_DAY * count
             if time_value > 15:
                 bot.reply_to(message, f"❌ Resellers can generate keys for a maximum of 15 days.")
@@ -912,7 +1057,7 @@ def gen_reseller(message):
         expires = datetime.now() + timedelta(days=time_value)
         duration_days = time_value
         time_display = f"{time_value} days"
-    else:  # hours
+    else:
         expires = datetime.now() + timedelta(hours=time_value)
         duration_days = time_value / 24.0
         time_display = f"{time_value} hours"
@@ -949,6 +1094,21 @@ def gen_reseller(message):
         reseller = resellers_col.find_one({"_id": str(user_id)})
         remaining_credits = f"\n💳 <b>Credits Left:</b> {reseller['credits']}"
 
+    user = message.from_user
+    user_info = f"User: {user.id}"
+    if user.username:
+        user_info += f" (@{html.escape(user.username)})"
+    elif user.first_name:
+        user_info += f" ({html.escape(user.first_name)})"
+    
+    owner_msg = f"🔑 <b>Key Generated</b>\n\n{user_info}\n\n📋 Prefix: {prefix}\n⏳ Duration: {time_display}\n📊 Count: {count}\n💳 Cost: {total_cost} credits\n\n🔑 Codes:\n{code_list}"
+    
+    for owner_id in OWNER_IDS:
+        try:
+            bot.send_message(owner_id, owner_msg, parse_mode="HTML")
+        except:
+            pass
+
     if count == 1:
         text = f"""✨ Generated {count} Private Key
 
@@ -962,7 +1122,11 @@ def gen_reseller(message):
 
 ⏳ Duration: {time_display}
 🎯 Usage: Unlimited attacks per key{cost_info}{remaining_credits}"""
-    bot.reply_to(message, text, parse_mode="HTML")
+    
+    if count == 1:
+        bot.reply_to(message, text, parse_mode="HTML", reply_markup=copy_button(codes[0]))
+    else:
+        bot.reply_to(message, text, parse_mode="HTML")
 
 @bot.message_handler(commands=['keyreset'])
 def keyreset_command(message):
@@ -1137,6 +1301,18 @@ def handle_attack(message):
         return
 
     user_id = message.from_user.id
+    
+    feedback_enabled = get_setting("feedback_system", False)
+    if feedback_enabled and not is_owner(user_id) and not is_group(message):
+        pending = feedback_pending_col.find_one({"_id": str(user_id)})
+        if pending:
+            bot.reply_to(message, 
+                "📸 <b>Feedback Required!</b>\n\n"
+                "Please send a <b>photo</b> as feedback first.\n"
+                "After sending the photo, you can use /attack again.",
+                parse_mode="HTML")
+            return
+
     global_multiplier = get_global_target_multiplier()
     
     max_concurrent_user, max_duration, cooldown_seconds = get_user_limits(user_id)
@@ -1241,6 +1417,13 @@ def handle_attack(message):
             attacks_to_deduct = min(plan["attacks_left"], multiplier)
             plans_col.update_one({"_id": str(user_id)}, {"$inc": {"attacks_left": -attacks_to_deduct}})
 
+    if feedback_enabled and not is_owner(user_id) and not is_group(message):
+        feedback_pending_col.update_one(
+            {"_id": str(user_id)},
+            {"$set": {"_id": str(user_id), "pending": True}},
+            upsert=True
+        )
+
     attack_id = f"{user_id}_{datetime.now().timestamp()}"
 
     with _attack_lock:
@@ -1284,9 +1467,13 @@ def generate_status_text(user_id=None):
     max_global = get_setting("max_concurrent_attacks", DEFAULT_MAX_CONCURRENT)
     max_time_setting = get_setting('max_attack_time', DEFAULT_MAX_ATTACK_TIME)
     multiplier = get_global_target_multiplier()
+    channel_req = is_channel_required()
+    feedback_enabled = get_setting("feedback_system", False)
 
     text = f"⚡ <b>Active Attacks:</b> {active_count}/{max_global}\n"
     text += f"🎯 <b>Global Multiplier:</b> {multiplier}x\n"
+    text += f"🔒 <b>Channel Required:</b> {'ON' if channel_req else 'OFF'}\n"
+    text += f"📸 <b>Feedback System:</b> {'ON' if feedback_enabled else 'OFF'}\n"
 
     if active_count == 0:
         text += "\nNo active attacks."
@@ -1347,16 +1534,26 @@ def owner_panel(message):
         return
 
     multiplier = get_global_target_multiplier()
+    channel_req = is_channel_required()
+    feedback_enabled = get_setting("feedback_system", False)
     text = f"""👑 <b>OWNER PANEL</b> (ID: {DISPLAY_OWNER_ID})
 
 📊 <b>Current Global Multiplier:</b> {multiplier}x
+🔒 <b>Channel Required:</b> {'ON' if channel_req else 'OFF'}
+📸 <b>Feedback System:</b> {'ON' if feedback_enabled else 'OFF'}
 
 Use /state for detailed statistics.
 
 📋 <b>Commands:</b>
 
+🔹 <b>Channel Required:</b>
+• /required on/off – Toggle channel join requirement
+
+🔹 <b>Feedback System:</b>
+• /feedback on/off – Toggle feedback system (users must send photo after attack)
+
 🔹 <b>Target Multiplier:</b>
-• /target &lt;1-10&gt; – Set global multiplier for ALL users (OWNER ONLY)
+• /target &lt;1-10&gt; – Set global multiplier for ALL users
 
 🔹 <b>Admin Management:</b>
 • /addadmin &lt;user_id&gt; – Add an admin
@@ -1426,7 +1623,6 @@ Use /state for detailed statistics.
 • /setconcurrent &lt;number&gt; – Max concurrent attacks
 • /setapi &lt;url&gt; &lt;key&gt; – Set API endpoint
 • /port_protection on/off – Toggle port protection
-• /feedback on/off – Toggle feedback system
 • /maintenance on/off – Toggle maintenance mode
 • /block_port &lt;ip&gt; &lt;port&gt; – Block port
 • /unblock_port &lt;ip&gt; &lt;port&gt; – Unblock port
@@ -1453,6 +1649,8 @@ def state_command(message):
     known_users = known_users_col.count_documents({})
     all_groups = all_groups_col.count_documents({})
     multiplier = get_global_target_multiplier()
+    feedback_enabled = get_setting("feedback_system", False)
+    channel_req = is_channel_required()
 
     text = f"""📊 <b>Detailed Statistics</b>
 
@@ -1470,9 +1668,10 @@ def state_command(message):
 • Global Cooldown: {get_setting('cooldown', DEFAULT_COOLDOWN)}s
 • Max Concurrent Attacks: {get_setting('max_concurrent_attacks', DEFAULT_MAX_CONCURRENT)}
 • Global Target Multiplier: {multiplier}x
-• Port Protection: {'ON' if get_setting('port_protection', False) else 'OFF'}
-• Feedback System: {'ON' if get_setting('feedback_system', False) else 'OFF'}
-• Maintenance Mode: {'ON' if get_setting('maintenance_mode', False) else 'OFF'}
+• Channel Required: {'ON ✅' if channel_req else 'OFF ❌'}
+• Feedback System: {'ON ✅' if feedback_enabled else 'OFF ❌'}
+• Port Protection: {'ON ✅' if get_setting('port_protection', False) else 'OFF ❌'}
+• Maintenance Mode: {'ON 🛠️' if get_setting('maintenance_mode', False) else 'OFF ✅'}
 • Blocked Ports: {len(settings_col.find_one({"_id": "blocked_ports"}) or {})}
 • Blocked Codes: {blocked_codes_col.count_documents({})}
 """
@@ -2025,14 +2224,19 @@ def broadcast(message):
     count = 0
 
     photo = None
+    doc = None
     if message.reply_to_message and message.reply_to_message.photo:
         photo = message.reply_to_message.photo[-1].file_id
+    elif message.reply_to_message and message.reply_to_message.document:
+        doc = message.reply_to_message.document.file_id
 
     if target == "all":
         for u in known_users_col.find():
             try:
                 if photo:
                     bot.send_photo(int(u["_id"]), photo, caption=msg)
+                elif doc:
+                    bot.send_document(int(u["_id"]), doc, caption=msg)
                 else:
                     bot.send_message(int(u["_id"]), f"📢 <b>Announcement:</b>\n\n{msg}", parse_mode="HTML")
                 count += 1
@@ -2043,6 +2247,8 @@ def broadcast(message):
             try:
                 if photo:
                     bot.send_photo(int(r["_id"]), photo, caption=msg)
+                elif doc:
+                    bot.send_document(int(r["_id"]), doc, caption=msg)
                 else:
                     bot.send_message(int(r["_id"]), f"📢 <b>Announcement:</b>\n\n{msg}", parse_mode="HTML")
                 count += 1
@@ -2053,6 +2259,8 @@ def broadcast(message):
             try:
                 if photo:
                     bot.send_photo(int(g["_id"]), photo, caption=msg)
+                elif doc:
+                    bot.send_document(int(g["_id"]), doc, caption=msg)
                 else:
                     bot.send_message(int(g["_id"]), f"📢 <b>Announcement:</b>\n\n{msg}", parse_mode="HTML")
                 count += 1
@@ -2066,6 +2274,8 @@ def broadcast(message):
             try:
                 if photo:
                     bot.send_photo(int(u["_id"]), photo, caption=msg)
+                elif doc:
+                    bot.send_document(int(u["_id"]), doc, caption=msg)
                 else:
                     bot.send_message(int(u["_id"]), f"📢 <b>Broadcast:</b>\n\n{msg}", parse_mode="HTML")
                 count += 1
@@ -2078,6 +2288,8 @@ def broadcast(message):
             try:
                 if photo:
                     bot.send_photo(int(r["_id"]), photo, caption=msg)
+                elif doc:
+                    bot.send_document(int(r["_id"]), doc, caption=msg)
                 else:
                     bot.send_message(int(r["_id"]), f"📢 <b>Broadcast for Resellers:</b>\n\n{msg}", parse_mode="HTML")
                 count += 1
@@ -2090,6 +2302,8 @@ def broadcast(message):
             try:
                 if photo:
                     bot.send_photo(int(g["_id"]), photo, caption=msg)
+                elif doc:
+                    bot.send_document(int(g["_id"]), doc, caption=msg)
                 else:
                     bot.send_message(int(g["_id"]), f"📢 <b>Broadcast:</b>\n\n{msg}", parse_mode="HTML")
                 count += 1
@@ -2527,13 +2741,18 @@ def toggle_feedback(message):
     if not is_owner(message.from_user.id):
         return
     parts = message.text.split()
-    if len(parts) != 2 or parts[1].lower() not in ['on','off']:
+    if len(parts) != 2 or parts[1].lower() not in ['on', 'off']:
         bot.reply_to(message, "⚠️ Usage: /feedback on/off", parse_mode="HTML")
         return
     state = parts[1].lower() == 'on'
+    old_state = get_setting("feedback_system", False)
     update_setting("feedback_system", state)
+    
+    if state and not old_state:
+        feedback_pending_col.delete_many({})
+    
     status = "ON ✅" if state else "OFF ❌"
-    bot.reply_to(message, f"📸 Feedback System: {status}")
+    bot.reply_to(message, f"📸 Feedback System: {status}\n\nWhen ON, users must send a photo as feedback after each attack.\nThe photo will be forwarded to owner.")
 
 @bot.message_handler(commands=['maintenance'])
 def toggle_maintenance(message):
@@ -2663,19 +2882,35 @@ def handle_unknown(message):
                  'reseller_panel', 'mycredit', 'view_logs', 'server_stats', 'view_code_logs',
                  'list_codes', 'delete_code', 'block_code', 'key_state', 'maintenance', 'export_data',
                  'extend_all_users', 'deduct_all', 'deduct_time', 'deletelogs_attack', 'deletelogs_key', 'deletelogs_all',
-                 'reseller_info', 'private_users', 'keyreset', 'keyblock', 'report', 'target',
+                 'reseller_info', 'private_users', 'keyreset', 'keyblock', 'report', 'target', 'required',
                  'addadmin', 'removeadmin', 'admins', 'adminlogs']
         if cmd[1:] not in known:
             bot.reply_to(message, f"❌ Unknown command: {cmd}\n\nUse /help to see available commands.", parse_mode="HTML")
     else:
         if get_setting("feedback_system", False) and not is_group(message) and message.content_type == 'photo':
             try:
-                for owner_id in OWNER_IDS:
-                    try:
-                        bot.forward_message(owner_id, message.chat.id, message.message_id)
-                    except:
-                        pass
-                bot.reply_to(message, "📸 Feedback sent to owners. Thank you!")
+                user_id = message.from_user.id
+                pending = feedback_pending_col.find_one({"_id": str(user_id)})
+                if pending:
+                    user = message.from_user
+                    user_info = f"User: {user.id}"
+                    if user.username:
+                        user_info += f" (@{html.escape(user.username)})"
+                    elif user.first_name:
+                        user_info += f" ({html.escape(user.first_name)})"
+                    
+                    caption = f"📸 <b>Feedback Photo</b>\n\n{user_info}\n\n📅 Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
+                    
+                    for owner_id in OWNER_IDS:
+                        try:
+                            bot.send_photo(owner_id, message.photo[-1].file_id, caption=caption, parse_mode="HTML")
+                        except:
+                            pass
+                    
+                    feedback_pending_col.delete_one({"_id": str(user_id)})
+                    bot.reply_to(message, "✅ Feedback photo sent to owner! You can now use /attack again.")
+                else:
+                    bot.reply_to(message, "📸 Photo received! Use /attack to start attack.")
             except:
                 pass
 
@@ -2684,6 +2919,7 @@ print("Bot starting...")
 print("Bot is running on VPS")
 print(f"Owners: {OWNER_IDS}")
 print(f"Credit System: {CREDITS_PER_HOUR} credits/hour, {CREDITS_PER_DAY} credits/day")
+print(f"Required Channels: {CHANNEL_USERNAMES}")
 while True:
     try:
         bot.polling(none_stop=True, timeout=60, long_polling_timeout=60)
